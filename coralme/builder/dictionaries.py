@@ -281,17 +281,17 @@ termination_subreactions = {'PrfA_mono_mediated_termination':
                             'N_terminal_methionine_cleavage':
                             {'enzymes': [],
                              'stoich': {'h2o_c': -1,
-                                        'met__L_c': 1, 'h_c': 1},
-                             'element_contribution': {'H': -10, 'O': -1,
+                                        'met__L_c': 1},
+                             'element_contribution': {'H': -9, 'O': -1,
                                                       'C': -5, 'N': -1,
                                                       'S': -1}},
 
-                            'peptide_deformylase_processing':
+                            ''peptide_deformylase_processing':
                             {'enzymes': [],
                              'stoich': {'h2o_c': -1,
-                                        'for_c': 1},
+                                        'for_c': 1, 'h_c': 1},
                              'element_contribution':
-                                 {'H': 1, 'O': -1, 'C': -1}},
+                                 {'O': -1, 'C': -1}},
 
                             # This is a GTPS
                             'peptide_chain_release':
